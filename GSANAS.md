@@ -1,0 +1,4 @@
+### **GSANAS**
+O GSANAS é um módulo Android desenvolvido para ser executado em Smartphone, com o objetivo de acompanhar, em campo, a execução das ordens de serviços comerciais e operacionais, como por exemplo: fiscalização, ligação de água, vistoria do imóvel, limpeza, verificação de vazamento, entre outros. Diferencia-se, portanto, do GSANEOS, cujo objetivo é o de acompanhar, em campo, a execução das ordens de serviços de cobrança.
+
+O sistema GSAN Web está apto a gerar e transmitir o movimento das ordens de serviço correspondentes para o Smartphone, permitindo à equipe de campo efetuar o acompanhamento e o registro da execução, retornando ao GSAN Web o resultado da execução das respectivas ordens de serviço, para que sejam efetuadas as atualizações cabíveis na base corporativa de dados. É requisito que o Smartphone possua instalado o Sistema Operacional Android, para o qual foi modelado o ambiente do banco de dados relacional.
